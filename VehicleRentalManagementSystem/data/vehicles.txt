@@ -1,0 +1,6 @@
+Car|V001|Toyota|Camry|KA01AB1234|1500.00|true
+Car|V002|Honda|City|MH02CD5678|1200.00|true
+Car|V003|Hyundai|Creta|DL03EF9012|1800.00|true
+Bike|V004|Royal Enfield|Classic 350|KA04GH3456|500.00|true
+Bike|V005|Honda|Activa|MH05IJ7890|300.00|true
+Bike|V006|Yamaha|R15|TN06KL2345|600.00|true

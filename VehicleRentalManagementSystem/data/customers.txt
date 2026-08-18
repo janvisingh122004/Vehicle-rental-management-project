@@ -1,0 +1,3 @@
+C001|Rahul Sharma|9876543210|rahul@example.com
+C002|Priya Singh|8765432109|priya@example.com
+C003|Amit Patel|7654321098|amit@example.com
